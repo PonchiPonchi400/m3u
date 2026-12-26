@@ -96,4 +96,16 @@ https://cdn-non-eu.lulzy.eu/vbase_720/main_stream.m3u8
 #EXTINF:-1 tvg-chno="109" group-title="Others" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Logo_Cuarenta_TV.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original", Cuarenta TV
 https://cdn.40mediagroup.com/live/c7eds/cuarentaTV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 tvg-chno="110" group-title="Orbit" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/2x2_logo_2021.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original", 2x2 English
+https://toy.vcdn.fyi/2x2/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-chno="111" group-title="Others" tvg-logo="https://static.wikitide.net/indietvwiki/1/15/VOLTIX_2025.svg", Voltix
+https://toy.vcdn.fyi/voltix/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-chno="112" group-title="Orbit" tvg-logo="https://cdn.vueue.live/channel-assets/jnime/icon.png", JNIME
+https://toy.vcdn.fyi/jnime/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-chno="113" group-title="Orbit" tvg-logo="https://cdn.vueue.live/channel-assets/diji2/icon.png", Dijit 2
+https://toy.vcdn.fyi/diji2/tracks-v1a1/mono.m3u8
+
 
